@@ -1,14 +1,14 @@
-﻿# Face Filters
+﻿# CV Face Filters
 
-A C++ OpenCV face filtering project using Haar cascade detection and image/video processing utilities.
+A C++ OpenCV project for face detection and face-filter image/video processing using Haar cascade assets.
 
 ## Tech Stack
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
 
 ## Features
-- Detects faces with a Haar cascade XML model
-- Applies image filters and display utilities in C++
-- Includes OpenCV-oriented source and header files
+- Detects faces with a Haar cascade model
+- Applies filter and display utilities in C++
+- Organizes OpenCV source and headers for image/video experiments
 
 ## Getting Started
 
@@ -16,9 +16,9 @@ A C++ OpenCV face filtering project using Haar cascade detection and image/video
 C++17 compiler and OpenCV development libraries.
 
 ### Installation
-1. Install OpenCV for your language runtime.
-1. For Python files, create a virtual environment and install packages imported by the scripts.
-1. For C++ files, open the project/CMake files if present or compile the `.cpp` files with OpenCV include and library paths.
+1. Install OpenCV for the language used by the project.
+1. For C++ sources, compile with OpenCV include and library paths.
+1. For Python scripts, create a virtual environment and install imported packages before running the target script.
 
 ## Project Structure
 ```text
@@ -30,11 +30,12 @@ C++17 compiler and OpenCV development libraries.
 - CMakeSettings.json
 - CS5330_Project_1.pdf
 - haarcascade_frontalface_alt.xml
+- README.md
 - readme.txt
 ```
 
-## Course Context
-CS5330 Computer Vision.
+## Academic Context
+Developed for CS5330 Pattern Recognition and Computer Vision at Northeastern University.
 
 ---
 *Academic project - not intended for production use.*
